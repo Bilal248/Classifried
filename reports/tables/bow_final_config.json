@@ -1,0 +1,16 @@
+{
+  "max_side": 256,
+  "step": 8,
+  "sizes": [
+    8,
+    16,
+    24
+  ],
+  "clahe": false,
+  "denoise": true,
+  "color": true,
+  "root": false,
+  "norm": "hellinger",
+  "levels": 2,
+  "min_contrast": 30
+}

@@ -1,0 +1,23 @@
+# local package
+-e .
+
+# torch 2.2.2 is the last release with Intel (x86_64) macOS wheels,
+# it also needs numpy < 2 and python <= 3.12
+torch==2.2.2
+torchvision==0.17.2
+numpy==1.26.4
+timm==1.0.31
+huggingface_hub==2.5.0
+opencv-contrib-python-headless==4.11.0.86
+scikit-learn==1.9.1
+scipy==1.17.1
+pandas==3.0.6
+matplotlib==3.11.2
+seaborn==0.13.2
+pillow==13.0.0
+tqdm==4.70.1
+click==8.5.1
+python-dotenv==1.2.4
+ipykernel==7.4.0
+tabulate==0.10.0
+python-docx==1.2.0
