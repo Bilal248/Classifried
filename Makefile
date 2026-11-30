@@ -68,12 +68,6 @@ bow: data
 cnn: data
 	$(PYTHON_INTERPRETER) -m src.models.train_cnn extract evaluate figures
 
-## Build the combined Word report (reports/Food_Classification_Report_BoVW_vs_CNN.docx)
-report:
-	$(PYTHON_INTERPRETER) -m src.models.make_tables
-	$(PYTHON_INTERPRETER) -m src.visualization.report_figures
-	$(PYTHON_INTERPRETER) reports/build_report.py
-
 ## Run both assignments and build the report
 all: bow cnn report
 
